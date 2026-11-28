@@ -49,12 +49,14 @@ Product engineer in Bangalore. I build the parts of a product that make money, a
 ## In numbers
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=7d9bff&fire=7d9bff&currStreakNum=e6e8eb&sideNums=e6e8eb&currStreakLabel=e6e8eb&sideLabels=9aa3ad&dates=9aa3ad&stroke=9aa3ad"><img src="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=1a3fc4&fire=1a3fc4&currStreakNum=15181c&sideNums=15181c&currStreakLabel=15181c&sideLabels=565d66&dates=565d66&stroke=565d66" alt="Contribution streak" width="60%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=7d9bff&fire=7d9bff&currStreakNum=e6e8eb&sideNums=e6e8eb&currStreakLabel=e6e8eb&sideLabels=9aa3ad&dates=9aa3ad&stroke=9aa3ad"><img src="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=1a3fc4&fire=1a3fc4&currStreakNum=15181c&sideNums=15181c&currStreakLabel=15181c&sideLabels=565d66&dates=565d66&stroke=565d66" alt="Contribution streak" height="140"></picture>
+&nbsp;&nbsp;
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=e6e8eb&text_color=9aa3ad&langs_count=6&exclude_repo=pavetheway-backend"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=15181c&text_color=565d66&langs_count=6&exclude_repo=pavetheway-backend" alt="Most used languages" height="140"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Aasirwal&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Aasirwal&theme=github" alt="Contributions over the past year" width="100%"></picture>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=e6e8eb&text_color=9aa3ad&langs_count=8&exclude_repo=pavetheway-backend"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=15181c&text_color=565d66&langs_count=8&exclude_repo=pavetheway-backend" alt="Most used languages" width="49%"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Aasirwal&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Aasirwal&theme=github" alt="Contributions over the past year" width="640"></picture>
+</p>
 
 ## Badges
 
