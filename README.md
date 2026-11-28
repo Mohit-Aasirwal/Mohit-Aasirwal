@@ -8,6 +8,7 @@ Product engineer in Bangalore. I build the parts of a product that make money, a
 <p>
 <a href="https://mohitaasirwal.vercel.app"><img src="https://img.shields.io/badge/Portfolio-15181c?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="mailto:mohitaasirwal@gmail.com"><img src="https://img.shields.io/badge/Email_me-1a3fc4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
+<a href="https://drive.google.com/file/d/1WBwioraJDKJ9bus9Dyo1JVqUOc4eeI6d/view"><img src="https://img.shields.io/badge/Resume-b3261e?style=for-the-badge" alt="Resume"></a>
 <a href="https://www.linkedin.com/in/mohit-aasirwal"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
 <a href="https://twitter.com/aasirwalmohit"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
 <img src="https://img.shields.io/badge/Open_to_work-2e7d4f?style=for-the-badge" alt="Open to work">
