@@ -48,19 +48,18 @@ Product engineer in Bangalore. I build the parts of a product that make money, a
 
 ## In numbers
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=mohit-aasirwal&show_icons=true&hide_border=true&bg_color=00000000&title_color=e6e8eb&text_color=9aa3ad&icon_color=7d9bff&include_all_commits=true"><img src="https://github-readme-stats.vercel.app/api?username=mohit-aasirwal&show_icons=true&hide_border=true&bg_color=00000000&title_color=15181c&text_color=565d66&icon_color=1a3fc4&include_all_commits=true" alt="GitHub stats" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=7d9bff&fire=7d9bff&currStreakNum=e6e8eb&sideNums=e6e8eb&currStreakLabel=e6e8eb&sideLabels=9aa3ad&dates=9aa3ad&stroke=9aa3ad"><img src="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=1a3fc4&fire=1a3fc4&currStreakNum=15181c&sideNums=15181c&currStreakLabel=15181c&sideLabels=565d66&dates=565d66&stroke=565d66" alt="Contribution streak" width="49%"></picture>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=7d9bff&fire=7d9bff&currStreakNum=e6e8eb&sideNums=e6e8eb&currStreakLabel=e6e8eb&sideLabels=9aa3ad&dates=9aa3ad&stroke=9aa3ad"><img src="https://streak-stats.demolab.com/?user=mohit-aasirwal&hide_border=true&background=00000000&ring=1a3fc4&fire=1a3fc4&currStreakNum=15181c&sideNums=15181c&currStreakLabel=15181c&sideLabels=565d66&dates=565d66&stroke=565d66" alt="Contribution streak" width="60%"></picture>
 </p>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Aasirwal&theme=github_dark"><img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mohit-Aasirwal&theme=github" alt="Contributions over the past year" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=e6e8eb&text_color=9aa3ad&langs_count=8"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=15181c&text_color=565d66&langs_count=8" alt="Most used languages" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=e6e8eb&text_color=9aa3ad&langs_count=8&exclude_repo=pavetheway-backend"><img src="https://github-readme-stats.vercel.app/api/top-langs?username=mohit-aasirwal&layout=compact&hide_border=true&bg_color=00000000&title_color=15181c&text_color=565d66&langs_count=8&exclude_repo=pavetheway-backend" alt="Most used languages" width="49%"></picture>
 
 ## Badges
 
 [![Holopin badge board](https://holopin.me/mohitaasirwal)](https://holopin.io/@mohitaasirwal)
 
-<img src="https://github.com/Mohit-Aasirwal/Mohit-Aasirwal/blob/main/BH_AccretionDisk_Sim_Banner_360.gif?raw=true" alt="Simulation of a black hole accretion disk" width="100%">
+<img src="https://raw.githubusercontent.com/Mohit-Aasirwal/Mohit-Aasirwal/main/BH_AccretionDisk_Sim_Banner_360.gif" alt="Simulation of a black hole accretion disk" width="100%">
 
 <p align="right"><img src="https://komarev.com/ghpvc/?username=mohit-aasirwal&label=Profile%20views&color=15181c&style=flat" alt="Profile views"></p>
